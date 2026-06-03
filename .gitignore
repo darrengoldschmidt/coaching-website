@@ -1,0 +1,55 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.env
+
+# Next.js
+.next
+out
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+.vercel
+.env*.local
+
+# Vercel env dumps (contain real secrets — never commit)
+vercel_env.txt
+vercel_env_*.txt
+
+# === Portfolio hardening (added during public-repo prep) ===
+# Secrets — match ALL env variants, keep only the example
+.env
+.env.*
+!.env.example
+.vercel
+
+# Agent / local-tooling junk (never public)
+.claude/
+.codex/
+.cursor/
+memory/
+resume.md
+
+# Scratch / build artifacts
+build_error.txt
+anxiety_raw.txt
+out/

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Homepage - Highest Priority -->
+  <url>
+    <loc>https://michoelgoldschmidt.com/</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- About Page - Entity Clarity -->
+  <url>
+    <loc>https://michoelgoldschmidt.com/about</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Articles Index Page - High Priority for Content Discovery -->
+  <url>
+    <loc>https://michoelgoldschmidt.com/articles</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Human Systems Framework - Methodology Overview -->
+  <url>
+    <loc>https://michoelgoldschmidt.com/human-systems-framework</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Work With Me - Coaching Overview and Pricing -->
+  <url>
+    <loc>https://michoelgoldschmidt.com/work-with-me</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Coaching Terms & Clarity - Coaching Boundaries and Expectations -->
+  <url>
+    <loc>https://michoelgoldschmidt.com/coaching-terms</loc>
+    <lastmod>2026-02-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Individual Article Pages — Ordered by Human Systems Framework Layers -->
+
+  <!-- Layer 1: Foundation (Diagnosis) -->
+  <url>
+    <loc>https://michoelgoldschmidt.com/articles/why-behind-why</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://michoelgoldschmidt.com/articles/why-chain</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Layer 2: Identity (Self-Worth) -->
+  <url>
+    <loc>https://michoelgoldschmidt.com/articles/holding-of-yourself</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Layer 3: Response Tools (Active Regulation) -->
+  <url>
+    <loc>https://michoelgoldschmidt.com/articles/reframe-playbook</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://michoelgoldschmidt.com/articles/counter-emotion</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://michoelgoldschmidt.com/articles/humor-regulation</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Layer 4: Rehearsal (Behavioral Installation) -->
+  <url>
+    <loc>https://michoelgoldschmidt.com/articles/visualization</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Layer 5: Infrastructure (Consistency) -->
+  <url>
+    <loc>https://michoelgoldschmidt.com/articles/schedule-contemplation</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- LLM Discovery File - Important for AI/AEO -->
+  <url>
+    <loc>https://michoelgoldschmidt.com/llms.txt</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- LLM Extended Context File - Detailed FAQs and Additional Context -->
+  <url>
+    <loc>https://michoelgoldschmidt.com/llms-full.txt</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>
